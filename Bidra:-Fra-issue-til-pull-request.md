@@ -22,10 +22,12 @@ Issues er ofte der snøballen begynner å rulle. Vi ønsker at feil, forslag, in
 
 ### Opprette et nytt issue
 Klikk på "Issues" fanen. Dobbeltsjekk at issuet ikke eksisterer før du eventuelt klikker på "New Issue".
-[img1]
+
+[[images/bidra-fra-issue-til-pr/001-new-issue-btn.png]]
 
 Du vil få vil få presentert en mal på hvordan du best mulig kan beskrive ditt nye "issue". Det er veldig fint om du legger på relevante tagger og eventuelt assigner deg selv om det er du som skal gjøre ting. Du kan også merke andre bidragsytere. 
-[img2]
+
+[[images/bidra-fra-issue-til-pr/002-new-issue-form.png]]
 
 ### Knytte issues til pull requests
 Dersom det eksisterer eller du underveis oppretter en pull request er det fint om du kobler den sammen med ditt issue slik at den automatisk lukkes når pull requesten merges inn. Dette kan gjøres fra direkte fra issuet, men gir ofte mer mening å koble fra pull requesten (selv om det i praksis er det samme som skjer).
