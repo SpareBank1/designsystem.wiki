@@ -1,14 +1,12 @@
-## Innhold 
-
 - [Issues](#issues)
   - [Opprette et nytt issue](#opprette-et-nytt-issue)
   - [Knytte issues til pull requests](#knytte-issues-til-pull-requests)
 - [Koden](#koden)
   - [Formattering](#formattering)
   - [Styling med LESS](#styling-med-less)
-    - [BEM - Block, element, modifier](#BEM-Block,-element,-modifier)
+    - [BEM - Block, element, modifier](#bem---block-element-modifier)
   - [JavaScript og React](#javascript-og-react)
-    - [Bruk ES2015+](#bruk-es2015+)
+    - [Bruk ES2015+](#bruk-es2015)
     - [Videresend props](#videresend-props)
     - [Ikke rename DOM-props](#ikke-rename-dom-props)
     - [Legg til rette for ekstra klassenavn](#legg-til-rette-for-ekstra-klassenavn)
