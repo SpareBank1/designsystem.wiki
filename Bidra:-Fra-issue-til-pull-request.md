@@ -12,10 +12,12 @@
     - [Legg til rette for ekstra klassenavn](#legg-til-rette-for-ekstra-klassenavn)
     - [TypeScript definition filer](#typescript-definition-filer)
     - [Andre ting](#andre-ting)
-  - [Versjonskontroll](#versjonskontroll)
-    - [Commit-meldinger](#commit-meldinger)
-    - [Pull requests](#pull-requests)
-    - [Publisering](#publisering)
+- [Testing](#testing)
+- [Dokumentasjon](#dokumentasjon)
+- [Versjonskontroll](#versjonskontroll)
+  - [Commit-meldinger](#commit-meldinger)
+  - [Pull requests](#pull-requests)
+  - [Publisering](#publisering)
 
 ## Issues
 Issues er ofte der snøballen begynner å rulle. Vi ønsker at feil, forslag, innspill, diskusjoner og alt som hører med i størst mulig grad kommer inn på denne måten. Hvis du ønsker å fikse noe det ikke allerede finnes et issue på, bør du vurdere å opprette et. På den måten unngår vi at flere jobber med samme sak, samtidig som andre bidragsytere og forvaltere har en oversikt. God kommunikasjon er gull verdt.
