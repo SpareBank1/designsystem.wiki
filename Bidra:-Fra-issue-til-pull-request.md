@@ -38,7 +38,7 @@ Dersom det eksisterer eller du underveis oppretter en pull request er det fint o
 For at vi alle skal kunne være mest mulig på samme linje, har vi et par oppfordringer og retningslinjer til hvordan ting bør gjøres. Leser og følger du disse retningslinjene allerede fra start, sparer både du og de som går gjennom koden mye tid!
 
 ### Formattering
-Vi bruker prettier til formatere koden vår (både JS og LESS). Det kjøres enten i editoren din eller manuelt på stagede endringer med npm run prettier. Du kan sette opp prettier til å kjøre i editoren din slik.
+Vi bruker [prettier](https://prettier.io/) til formatere koden vår (både JS og LESS). Det kjøres enten i editoren din eller manuelt på stagede endringer med ``npm run prettier``. Du kan sette opp ``prettier`` til å [kjøre i editoren din slik](https://prettier.io/docs/en/editors.html).
 
 ### Styling med LESS
 Vi bruker [Less](http://lesscss.org/) som er et supersett av CSS. På tross av mulighetene dette åpner opp for, forsøker vi å ha et nøkternt forhold til hva vi bruker av funksjonalitet for å gjøre koden så leselig og fleksibel som mulig. I fremtiden er det kanskje noe helt annet som blir brukt. 
